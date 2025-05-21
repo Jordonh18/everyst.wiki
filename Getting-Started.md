@@ -1,5 +1,3 @@
-# Getting Started with Everyst
-
 **Welcome to Everyst!** This beginner-friendly guide will walk you through everything you need to know to get up and running with Everyst, your all-in-one network discovery and management tool.
 
 > **NOTE**: Everyst is currently in **Alpha 1.0** stage. Features and installation procedures may change in future releases.
