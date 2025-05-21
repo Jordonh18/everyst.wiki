@@ -122,7 +122,6 @@ If you prefer more control over the installation process:
    ```bash
    cd backend
    python manage.py migrate
-   python manage.py createsuperuser   # Follow the prompts to create an admin account
    cd ..
    ```
 
