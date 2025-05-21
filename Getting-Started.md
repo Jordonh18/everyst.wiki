@@ -4,10 +4,8 @@
 
 ## What You'll Learn In This Guide
 
-- What Everyst does and how it can help you
 - How to set up Everyst on your computer
 - How to use Everyst for the first time
-- Common questions and troubleshooting tips
 
 ## What You'll Need Before Starting
 
