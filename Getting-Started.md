@@ -163,18 +163,6 @@ You'll create your first user account, which will have full access to all Everys
 
 This account will be the "Owner" with complete control over your Everyst installation.
 
-## Configuration: Making Everyst Your Own
-
-Everyst comes pre-configured for most users, but you can customize it as needed.
-
-### Important Files You Might Need to Change
-
-If you need to make advanced changes, here are the key files:
-
-- **Backend Settings**: `backend/everyst_api/settings.py` - Controls how the server works
-- **Frontend Settings**: `vite.config.ts` - Controls how the user interface builds
-- **Visual Theme**: `tailwind.config.js` - Controls colors and appearance
-- **Security**: `certs/` folder - Contains SSL certificates for secure connections
 
 ### Environment Settings
 
@@ -193,3 +181,5 @@ For custom environment settings (like database connections or API keys):
    ```
 
 3. Save the changes and restart Everyst for them to take effect.
+
+Need more detailed information? Check out the [Complete User Guide] for in-depth documentation.
